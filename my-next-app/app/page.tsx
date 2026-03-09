@@ -17,32 +17,32 @@
 //   )
 // }
 
-// "use client"
-// import { useRouter } from "next/navigation"
+"use client"
+import { useRouter } from "next/navigation"
 
-// export default function GoToAbout(){
-//     const router = useRouter()
+export default function GoToAbout(){
+    const router = useRouter()
 
-//     return(
-//       <>
-//         <button onClick={() => router.push("/about")}>Go to About</button>
-//         <button onClick={() => router.replace("/contact")}>Go to About</button>
-//         <button onClick={() => router.push("/blog")}>Go to Blog</button>
-//         <button onClick={() => router.push("/contact")}>Go to Contact</button>
-//         <button onClick={() => router.push("/form")}>Registration Form</button>
-//           </>
-//     )
-// }
-
-"use client";
-
-export default function Home(){
-  return(
-    <>
-    <h1>{process.env.NEXT_PUBLIC_SITE}</h1>
-    </>
-  )
+    return(
+      <>
+        <button onClick={() => router.push("/about")}>Go to About</button>
+        <button onClick={() => router.replace("/contact")}>Go to About</button>
+        <button onClick={() => router.push("/blog")}>Go to Blog</button>
+        <button onClick={() => router.push("/contact")}>Go to Contact</button>
+        <button onClick={() => router.push("/form")}>Registration Form</button>
+          </>
+    )
 }
+
+// "use client";
+
+// export default function Home(){
+//   return(
+//     <>
+//     <h1>{process.env.NEXT_PUBLIC_SITE}</h1>
+//     </>
+//   )
+// }
 
 // import { createPost } from "./actions"
 
